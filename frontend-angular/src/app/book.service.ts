@@ -6,7 +6,7 @@ import { Book } from './book.model';
 @Injectable({ providedIn: 'root' })
 export class BookService {
   private http = inject(HttpClient);
-  private api = 'http://localhost:5000/api/books';
+  private api = '/api/books';
 
   list(search = ''): Observable<Book[]> {
     const suffix = search ? `?search=${encodeURIComponent(search)}` : '';
