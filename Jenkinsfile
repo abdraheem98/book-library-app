@@ -51,5 +51,11 @@ pipeline {
                 }
             }
         }
+
+        stage ('Success Report') {
+            steps {
+                echo 'Pipeline succesful'
+            }
+        }
     }
 }
