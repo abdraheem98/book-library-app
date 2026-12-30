@@ -47,7 +47,7 @@ pipeline {
         stage ('Run Frontend Tests') {
             steps {
                 dir('frontend-angular') {
-                    sh 'npm test -- --watch=false'
+                    sh 'npm test'
                 }
             }
         }
