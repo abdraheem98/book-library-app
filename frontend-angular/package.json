@@ -5,7 +5,7 @@
   "scripts": {
     "start": "ng serve --host 0.0.0.0",
     "build": "ng build",
-    "test": "ng test --watch=false"
+    "test": "ng test"
   },
   "dependencies": {
     "@angular/common": "^19.0.0",
